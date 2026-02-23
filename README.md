@@ -1,7 +1,12 @@
 # Azure-Cloud-Engineer-
 
 
-This repo consists of my learning notes and understanding of concepts 
+This repo docuements my learning of cloud , consists of my learning notes and understanding of concepts 
+
+
+## 📂 Repository Structure
+
+```
 
 azure-administrator-journey/
 │
@@ -45,5 +50,6 @@ azure-administrator-journey/
 │   └── cost-management.md
 │
 └── progress-log.md
+```
 
 
